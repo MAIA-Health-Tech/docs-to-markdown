@@ -1,5 +1,50 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Montagu+Slab:opsz,wght@16..144,100..700&display=swap");
+
 @import "tailwindcss";
 
+@config "../tailwind.config.js";
+
+:root {
+  --color-primary-r: 175;
+  --color-primary-g: 143;
+  --color-primary-b: 251;
+
+  --color-secondary-r: 144;
+  --color-secondary-g: 214;
+  --color-secondary-b: 222;
+}
+
 body {
-  @apply bg-gray-50 min-h-screen m-0;
+  @apply min-h-screen m-0 font-sans antialiased;
+  background: linear-gradient(135deg, #f8f6ff 0%, #f0f9fa 50%, #fff 100%);
+}
+
+.dark body {
+  background: linear-gradient(135deg, #1a1625 0%, #0f1419 50%, #0a0a0a 100%);
+}
+
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+.animate-float {
+  animation: float 3s ease-in-out infinite;
+}
+
+@keyframes pulse-glow {
+  0%, 100% {
+    box-shadow: 0 0 20px rgba(175, 143, 251, 0.3);
+  }
+  50% {
+    box-shadow: 0 0 40px rgba(175, 143, 251, 0.6);
+  }
+}
+
+.animate-pulse-glow {
+  animation: pulse-glow 2s ease-in-out infinite;
 }

@@ -10,9 +10,16 @@
     "preview": "vite preview"
   },
   "dependencies": {
+    "@heroui/button": "^2.2.30",
+    "@heroui/card": "^2.2.27",
+    "@heroui/system": "^2.4.26",
+    "@heroui/theme": "^2.4.26",
+    "@heroui/toast": "^2.0.20",
+    "@tailwindcss/typography": "^0.5.19",
     "@tailwindcss/vite": "^4.1.18",
     "@types/turndown": "^5.0.6",
     "clsx": "^2.1.1",
+    "framer-motion": "^12.33.0",
     "lucide-react": "^0.563.0",
     "mammoth": "^1.11.0",
     "pdfjs-dist": "^4.4.168",
